@@ -1,0 +1,10 @@
+# Las versiones de Lobulín que hay que tener para seguir jugando. Quien tenga una anterior no puede hacer nada más que actualizar.
+#
+#   número   iOS mínimo
+#
+# Solo se apuntan las obligatorias: de las demás no se dice nada. «iOS mínimo» es el que pide esa versión: a quien no puede instalarla no se le exige.
+# Las líneas viejas no se quitan.
+#
+# La leen los iPhone, en https://edotesi.github.io/lobulin/versiones.txt, y `scripts/release/play.py`, para la prioridad de Google Play.
+# ¡OJO! En la web se sube cuando la versión ya se puede descargar del App Store, nunca antes: los iPhone se quedarían cerrados y sin nada que instalar.
+# Ejemplo: 1.2.0 16.0

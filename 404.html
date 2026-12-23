@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lobulín</title>
+<script>
+// Cualquier otra dirección antigua de la web de Lobulín, a la misma en la nueva.
+var resto = location.pathname.match(/^\/lobulin\/(.+)/);
+if (resto) location.replace('https://www.lobulin.com/' + resto[1] + location.search + location.hash);
+</script>
+</head>
+<body>
+<p>La web de Lobulín está en <a href="https://www.lobulin.com/">www.lobulin.com</a>.</p>
+</body>
+</html>
